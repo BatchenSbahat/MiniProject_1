@@ -25,16 +25,16 @@ MiniProject_1/
 
 ## Setup and Reproducibility
 
-1. Create and activate a virtual environment:
+**1. Create and activate a virtual environment:**
 python -m venv .venv
-# Windows:
+Windows:
 .venv\Scripts\activate
-# macOS / Linux:
+macOS / Linux:
 source .venv/bin/activate
 
 
-2. Install dependencies:
+**2. Install dependencies:**
 pip install -r requirements.txt
 
 
-3. Run `Q1_neural_spikes.ipynb` and `Q2_laptop_analysis.ipynb` from top to bottom in a clean kernel. All generated plots are saved under `figures/`.
+**3. Run `Q1_neural_spikes.ipynb` and `Q2_laptop_analysis.ipynb` from top to bottom in a clean kernel. All generated plots are saved under `figures/`.**
